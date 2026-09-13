@@ -9,7 +9,8 @@ con `VICTORY` dopo l'ultima ondata o con `DEFEAT` alla sconfitta dell'eroe.
 ## Azioni
 
 - **Attacca:** l'eroe usa la propria `CombatAction`; il nemico risponde se vivo.
-- **Difenditi:** l'eroe rinuncia all'attacco e dimezza il danno grezzo in arrivo.
+- **Difenditi:** l'eroe infligge un contrattacco pari al 50% dell'attacco base e
+  dimezza il danno grezzo in arrivo.
 - **Usa pozione:** recupera fino a 20 HP e consuma una pozione; non e' possibile
   usare una pozione a HP pieni o senza disponibilita.
 
